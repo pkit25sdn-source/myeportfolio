@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Development</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #fafafa;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: linear-gradient(90deg, #0d6efd, #6610f2);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      border-bottom-left-radius: 2rem;
+      border-bottom-right-radius: 2rem;
+      margin-top: 56px; /* space for fixed navbar */
+    }
+    .code-box {
+      background: #f8f9fa;
+      border-left: 4px solid #0d6efd;
+      padding: 1rem;
+      margin: 1rem 0;
+      font-family: monospace;
+      font-size: 0.9rem;
+    }
+    footer {
+      background: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Portfolio [bi95oq]</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>🌐 Full Stack Development</h1>
+    <p>Bringing together the front-end, back-end, and database into one powerful solution</p>
+  </header>
+
+  <!-- Content -->
+  <div class="container my-5">
+
+    <h3>What It Means</h3>
+    <p>
+      Full Stack Development is more than just coding both the front and back of a website.  
+      It’s the ability to design, build, and connect all the moving pieces of an application — 
+      from what the user sees on screen, to the server that processes requests, and finally the database 
+      that stores information. A true full stack developer can take an idea and turn it into a complete, 
+      working product.
+    </p>
+
+    <h4>🖥 Front-End (User Side)</h4>
+    <p>
+      The front-end is everything the user sees and interacts with. It’s not only about making things 
+      look nice, but also ensuring accessibility, responsiveness, and smooth interactions.  
+      Technologies like <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, 
+      and frameworks like <strong>Bootstrap</strong> bring designs to life.
+    </p>
+    <div class="p-3 border rounded bg-white shadow-sm">
+      <label>Type your favorite color:</label>
+      <input type="text" id="colorInput" class="form-control my-2" placeholder="e.g. blue">
+      <button class="btn btn-primary" onclick="changeColor()">Change Background</button>
+    </div>
+
+    <h4 class="mt-5">⚙️ Back-End (Server Side)</h4>
+    <p>
+      Behind the scenes, the back-end is like the brain of the application.  
+      It decides how data should be processed, who can access it, and what should happen when 
+      a request is made. Languages like <strong>Node.js</strong>, <strong>Python</strong>, or 
+      <strong>PHP</strong> are common here.
+    </p>
+    <p>Example Node.js server:</p>
+    <div class="code-box">
+      const express = require("express"); <br>
+      const app = express(); <br><br>
+      app.get("/", (req, res) => res.send("Hello from the server!")); <br>
+      app.listen(3000);
+    </div>
+
+    <h4 class="mt-5">💾 Database Layer</h4>
+    <p>
+      The database is where information lives. It could be a structured <strong>SQL</strong> database 
+      (like MySQL or PostgreSQL) or a flexible <strong>NoSQL</strong> one (like MongoDB).  
+      This layer ensures data is stored securely and retrieved quickly when needed.
+    </p>
+    <div class="code-box">
+      SELECT name, email <br>
+      FROM users <br>
+      WHERE active = 1;
+    </div>
+
+    <h4 class="mt-5">🔄 How They Connect</h4>
+    <p>
+      Here’s how the pieces work together in real life:
+    </p>
+    <ol>
+      <li>A user types something or clicks a button in the browser.</li>
+      <li>The front-end (JavaScript) sends a request to the server.</li>
+      <li>The back-end receives it, checks rules, and talks to the database.</li>
+      <li>The database provides the right data back to the server.</li>
+      <li>The server sends a response, and the front-end updates instantly. ✅</li>
+    </ol>
+
+    <div class="alert alert-info mt-4">
+      <strong>Conclusion:</strong>  
+      Full Stack Development matters because it unites design, logic, and data into one working 
+      application. It’s what allows a developer not only to make something look good, but also 
+      to make it work smoothly and reliably. This “end-to-end” skillset is highly valued in 
+      today’s tech world.
+    </div>
+  </div>
+ 
+ <!-- Footer -->
+  <footer>
+  <p>© 2025 Sudip Nepali | Aspiring Full Stack Developer</p>
+  </footer>
+
+
+  <script>
+    function changeColor() {
+      const color = document.getElementById("colorInput").value;
+      document.body.style.background = color || "#fafafa";
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

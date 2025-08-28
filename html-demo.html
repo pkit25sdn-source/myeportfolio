@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Demo - Mini Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+    }
+    header, footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    main {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      color: #333;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 1.5rem;
+    }
+    .profile-pic {
+      width: 120px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1rem auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    footer {
+      margin-top: 2rem;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    .back-btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Resume Demo</h1>
+  </header>
+
+  <main>
+    <!-- Profile -->
+    <section>
+      <img src="./img/sudip.jpg" alt="Profile Picture" class="profile-pic">
+      <h2>About Me</h2>
+      <p>Hello! My name is <strong>Sudip Nepali</strong>. I am an aspiring full stack developer passionate about creating beautiful and functional web applications.</p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2>My Skills</h2>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+        <li>Python (Basics)</li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>Year</th>
+          <th>Course</th>
+          <th>Institution</th>
+        </tr>
+        <tr>
+          <td>2025-current</td>
+          <td>BSc in Computer Science</td>
+          <td>Sunderland University</td>
+        </tr>
+        <tr>
+          <td>2023-2025</td>
+          <td>Computer Science</td>
+          <td>PHSS College</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Back to HTML -->
+    <section>
+      <a href="html.html" class="back-btn">← Back to HTML Page</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Resume Demo | Built with Pure HTML</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Understanding CSS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f4f6f9; }
+    .highlight-box {
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      color: white;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    ul li {
+      margin-bottom: 0.6rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">My ePortfolio [bi96eo]</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Fullstack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div class="container mt-5 pt-4">
+    <h1 class="mb-3">What is CSS?</h1>
+    <p>
+      If HTML is the <strong>frame of a house</strong>, then CSS is the <strong>interior design</strong>.  
+      It decides how the walls are painted, where the furniture goes, and how the lights glow.  
+      Without CSS, every webpage would look like plain text and boxes — functional, but lifeless.  
+    </p>
+
+    <div class="highlight-box">
+      <h4 class="mb-2">✨ CSS Brings Style & Personality</h4>
+      <p class="mb-0">
+        From choosing a color scheme to adjusting layouts for mobile, CSS shapes the user’s 
+        experience and makes websites not just usable, but memorable.
+      </p>
+    </div>
+
+    <h3 class="mt-4">Core Ideas in CSS</h3>
+    <ul>
+      <li><strong>Selectors:</strong> Target elements like headings, buttons, or custom classes.</li>
+      <li><strong>Box Model:</strong> Imagine each element wrapped in padding, borders, and margins.</li>
+      <li><strong>Layouts:</strong> Flexbox & Grid help build modern, responsive page designs.</li>
+      <li><strong>Responsiveness:</strong> Media queries let websites adjust for any screen size.</li>
+      <li><strong>Transitions:</strong> Hover effects and animations add life without needing JavaScript.</li>
+    </ul>
+
+    <h3 class="mt-4">Example in Action</h3>
+    <p>Here’s a simple styled element using CSS:</p>
+    <div class="highlight-box">
+      <p>This box is styled with CSS — background gradient, padding, rounded corners, and shadows.</p>
+    </div>
+    <p class="mt-3">
+      🔗 <a href="css-demo.html" target="_blank" class="btn btn-primary" rel="noopener">Open Real Life CSS Demo</a>
+    </p>
+
+    <h3 class="mt-4">Conclusion</h3>
+    <p>
+      CSS is more than decoration — it’s about <strong>clarity, usability, and emotion</strong>.  
+      A well-designed site builds trust, guides the eye, and makes interaction effortless.  
+      Mastering CSS means you can transform a dull skeleton into a polished, professional, 
+      and responsive experience that users actually enjoy.
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p>© 2025 MyPortfolio</p>
+  </footer>
+</body>
+</html>
