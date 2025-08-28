@@ -22,7 +22,7 @@ my-portfolio/
 
 ## Screenshot
 
-Here’s a preview of the Home page:
+Here’s a preview of home pages:
 
 ![alt text](image-1.png)
 
