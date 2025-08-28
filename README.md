@@ -44,7 +44,7 @@ Here’s a preview of home pages:
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/my-portfolio.git
+   git clone https://github.com/pkit25sdn-source/myeportfolio.git
    cd my-portfolio
 Open the folder in Visual Studio Code.
 
